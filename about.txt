@@ -1,0 +1,6 @@
+removing the "wireframe" stuff
+
+entirely remove "Sitemap" section
+entirely remove the black navbar at the top fo the page
+with the title "Wireframe v2"
+remove all "notes" section, condense all notes into a single .txt doc

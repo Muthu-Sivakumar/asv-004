@@ -1,0 +1,30 @@
+RAJ ASAVA SPEAKER SITE - CONSOLIDATED NOTES
+
+Home
+- Keep the 80M+ meal figure as the latest and consistent figure across the site.
+- Logo use requires permission from each organization.
+- Use only verified, signed testimonials; do not invent quotes. Potential sources include keynote hosts, North Texas Food Bank, Feeding America, corporate event hosts, and GivingPi.
+- Keynote titles should be confirmed by Raj before launch.
+- The media section is "Featured in," not "Written by"; obtain cover-image permission from publishers.
+
+About
+- A full resume is needed from Raj to add employer names and dates.
+- [ ] placeholders for employment and startup details must be replaced with confirmed information.
+- Copy for the Learning, Earning, Returning cards should be adapted from Raj's Life Mantra article.
+
+Speaking
+- Testimonial placeholders should remain until approved quotes are available.
+- The speaking topics and formats need Raj's final approval.
+
+Work and Impact
+- Confirm the names and dates for both startup ventures.
+- Confirm Raj's exact EDS years and a measurable outcome for the Association for Strategic Planning, DFW chapter.
+- Use one maintained HungerMitao chapter list because public counts vary between 7, 8, and 10.
+
+Recognition
+- Verify [Publisher] and [Presenter] cells.
+- Link award rows to press releases or photos where possible.
+
+Booking
+- The multi-step form is not yet connected to a database or form backend.
+- Replace placeholder contact details and speaker-kit files before launch.
